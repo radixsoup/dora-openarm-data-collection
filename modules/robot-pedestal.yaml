@@ -55,6 +55,9 @@ nodes:
     outputs:
       - state
       - status
+      # The target the driver sent last. Not wired yet; without the
+      # declaration dora drops it.
+      - commanded_position
 
   - id: left
     path: ../dora-openarm
@@ -66,6 +69,9 @@ nodes:
     outputs:
       - state
       - status
+      # The target the driver sent last. Not wired yet; without the
+      # declaration dora drops it.
+      - commanded_position
 
   # Renames the followers' outputs to the common names.
   - id: arms
