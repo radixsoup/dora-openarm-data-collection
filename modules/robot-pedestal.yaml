@@ -55,6 +55,7 @@ nodes:
     outputs:
       - state
       - status
+      - commanded_position
 
   - id: left
     path: ../dora-openarm
@@ -66,6 +67,7 @@ nodes:
     outputs:
       - state
       - status
+      - commanded_position
 
   # Renames the followers' outputs to the common names.
   - id: arms
